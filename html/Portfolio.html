@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .con1 {
+            flex: 1;
+            min-width: 200px; 
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .con1 img {
+            width: 100%; 
+            height: auto; 
+            display: block; 
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background-color: #222;
+            color: #bbb;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 80px;
+            font-size: 0.9em;
+            border-top: 1px solid #333;
+        }
+
+        button {
+            position: relative;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            border: none;
+            border-radius: 5px;
+            background: #ffffff;
+            box-shadow: 0px 6px 24px 0px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            color: rgb(0, 0, 0);
+            padding: 10px 20px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: #000000;
+            color: #ffffff;
+            transform: scale(1.1); 
+        }
+
+        /* Media Queries for responsiveness */
+        @media (max-width: 768px) {
+            .con1 {
+                min-width: 45%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .con1 {
+                min-width: 90%; 
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <br>
+    <center>
+        <h1>Here, you can see some photography of our studio</h1>
+    </center>
+    <div class="container">
+        <div class="con1" id="box1">
+            <img src="/media/1.png" alt="Studio Image 1">
+            <img src="/media/5.png" alt="Studio Image 5">
+            <img src="/media/9.png" alt="Studio Image 9">
+            <img src="/media/13.png" alt="Studio Image 13">
+        </div>
+
+        <div class="con1" id="box2">
+            <img src="/media/2.png" alt="Studio Image 2">
+            <img src="/media/6.png" alt="Studio Image 6">
+            <img src="/media/10.png" alt="Studio Image 10">
+            <img src="/media/14.png" alt="Studio Image 14">
+            <img src="/media/20.png" alt="Studio Image 20">
+        </div>
+
+        <div class="con1" id="box3">
+            <img src="/media/3.png" alt="Studio Image 3">
+            <img src="/media/7.png" alt="Studio Image 7">
+            <img src="/media/11.png" alt="Studio Image 11">
+            <img src="/media/15.png" alt="Studio Image 15">
+            <img src="/media/17.png" alt="Studio Image 17">
+        </div>
+
+        <div class="con1" id="box4">
+            <img src="/media/4.png" alt="Studio Image 4">
+            <img src="/media/8.png" alt="Studio Image 8">
+            <img src="/media/19.png" alt="Studio Image 19">
+            <img src="/media/18.png" alt="Studio Image 18">
+            <img src="/media/22.png" alt="Studio Image 22">
+        </div>
+    </div>
+    <br>
+    <br>
+    <div>
+        <Center><a href="/html/Index.html"><button>Home</button></a></Center>
+    </div>
+    <br>
+    <br>
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <p>&copy; 2025 Wedding Snap. All rights reserved.</p>
+        <p class="sub-text">Crafting timeless memories, one snap at a time.</p>
+    </footer>
+</body>
+
+</html>

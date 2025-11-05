@@ -1,0 +1,463 @@
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f8f8;
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+/* --- Navbar Styling --- */
+.super-navbar {
+    top: 0;
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    transition: all 0.3s ease-in-out;
+}
+
+.super-navbar.scrolled {
+    padding: 8px 0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.super-navbar__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.super-navbar__logo-wrapper {
+    position: relative;
+    width: 120px;
+    height: 60px;
+    overflow: hidden;
+    display: block;
+    min-width: 80px;
+}
+
+.super-navbar__logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.super-navbar__item-list {
+    display: flex;
+    gap: 30px;
+}
+
+.super-navbar__item {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    padding: 8px 0;
+    transition: color 0.3s ease, transform 0.2s ease;
+    position: relative;
+}
+
+.super-navbar__item::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #007bff;
+    left: 0;
+    bottom: 0;
+    transition: width 0.3s ease;
+}
+
+.super-navbar__item:hover {
+    color: #007bff;
+}
+
+.super-navbar__item:hover::after,
+.super-navbar__item.active::after {
+    width: 100%;
+}
+
+
+/* --- Main Content Containers --- */
+.con,
+.con1 {
+    min-height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+
+
+.con1 {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('/media/30_ASHVINI.jpg');
+}
+
+.con1 {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('/media/30_ASHVINI.jpg');
+    display: flex;
+    align-items: top;
+    justify-content: top;
+    padding-top: 500px;
+}
+
+.hero-text {
+    position: absolute;
+    z-index: 10;
+    padding: 20px;
+    max-width: 800px;
+}
+
+.hero-text h2 {
+    font-size: 3em;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.hero-text p {
+    font-size: 1.4em;
+    line-height: 1.5;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Text section */
+.con2 {
+    padding: 60px 25px;
+    max-width: 1000px;
+    margin: 0 auto 40px auto;
+    text-align: center;
+}
+
+#co2 p {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+/* --- Quick Portfolio Button --- */
+button {
+    background-color: #e91e63;
+    color: white;
+    padding: 18px 40px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    box-shadow: 0 4px 10px rgba(233, 30, 99, 0.3);
+}
+
+button:hover {
+    background-color: #d81b60;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(233, 30, 99, 0.4);
+}
+
+button span {
+    display: block;
+}
+
+/* --- Award Section --- */
+.award {
+    min-height: 350px;
+    /* This property isn't valid for background-size. Did you mean 'contain' or 'cover'? */
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    margin-top: 60px;
+    padding: 40px 20px;
+    /* Added for responsiveness */
+    flex-wrap: wrap;
+    gap: 20px;
+    /* Adds space between the images */
+}
+
+.award img {
+    max-width: 100%;
+    /* Ensures images don't overflow their container */
+    height: auto;
+    /* Maintains aspect ratio */
+    flex-grow: 1;
+    /* Allows images to grow and take available space */
+    flex-shrink: 1;
+    /* Allows images to shrink if needed */
+    flex-basis: 200px;
+    /* Suggests a base width for each image before flexing */
+    object-fit: contain;
+    /* Ensures the entire image is visible within its box */
+}
+
+/* --- Marquee for Collaboration Brands --- */
+marquee {
+    background-color: #ffffff;
+    padding: 30px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    margin-top: 60px;
+    white-space: nowrap;
+    overflow: hidden;
+    height: auto;
+}
+
+marquee img {
+    height: 90px;
+    margin: 0 50px;
+    vertical-align: middle;
+    display: inline-block;
+    max-width: none;
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+
+marquee img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+/* --- Testimonial Boxes --- */
+.containerbox {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 25px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.box {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 35px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    flex: 1;
+    min-width: 320px;
+    max-width: 550px;
+    box-sizing: border-box;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.box p {
+    font-style: italic;
+    color: #666;
+    margin: 0;
+    line-height: 1.7;
+    font-size: 1.05em;
+}
+
+/* --- YouTube Videos Section --- */
+.yt {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 25px;
+    background-color: #f0f0f0;
+    margin-top: 60px;
+}
+
+.yt iframe {
+    width: 100%;
+    max-width: 640px;
+    height: 360px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.yt iframe:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Footer Styling --- */
+footer {
+    background-color: #222;
+    color: #bbb;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 80px;
+    font-size: 0.9em;
+    border-top: 1px solid #333;
+}
+
+footer p {
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Media Queries for Responsive --- */
+
+@media (max-width: 768px) {
+    .super-navbar__content {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+
+    .super-navbar__item-list {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .super-navbar__item {
+        font-size: 0.95em;
+        padding: 5px 10px;
+    }
+
+    .award {
+        min-height: unset;
+        /* Remove min-height on smaller screens if it causes issues */
+        padding: 20px 10px;
+    }
+
+    .award img {
+        flex-basis: calc(50% - 20px);
+        /* Two images per row on tablets */
+    }
+
+    .con,
+    .con1 {
+        min-height: 300px;
+        margin-top: 120px;
+    }
+
+    .con2 {
+        padding: 40px 15px;
+    }
+
+    #co2 p {
+        font-size: 1.1em;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 1.1em;
+    }
+
+    .containerbox {
+        padding: 40px 15px;
+        gap: 20px;
+    }
+
+    .box {
+        min-width: 280px;
+        max-width: 100%;
+        padding: 25px;
+    }
+
+    .yt {
+        padding: 40px 15px;
+        gap: 20px;
+    }
+
+    .yt iframe {
+        height: 250px;
+    }
+
+    marquee img {
+        height: 70px;
+        margin: 0 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .super-navbar__logo-wrapper {
+        width: 100px;
+        height: 50px;
+    }
+
+    .super-navbar__item-list {
+        gap: 10px;
+    }
+
+    .super-navbar__item {
+        font-size: 0.85em;
+        padding: 5px;
+    }
+
+    .award img {
+        flex-basis: 100%;
+        /* One image per row on mobile phones */
+    }
+
+    .con,
+    .con1 {
+        min-height: 250px;
+        margin-top: 100px;
+    }
+
+    .con2 {
+        padding: 30px 10px;
+    }
+
+    #co2 p {
+        font-size: 1em;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+
+    .containerbox {
+        padding: 30px 10px;
+    }
+
+    .box {
+        padding: 20px;
+    }
+
+    .box p {
+        font-size: 0.95em;
+    }
+
+    .yt iframe {
+        max-width: 100%;
+        height: 200px;
+    }
+
+    marquee img {
+        height: 50px;
+        margin: 0 15px;
+    }
+}
